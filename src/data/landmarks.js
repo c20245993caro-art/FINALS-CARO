@@ -15,8 +15,7 @@ export const landmarks = [
     description:
       'A weathered Spanish-era lighthouse rises above a quiet coastal landscape, with old ruins and sweeping views of the Panay Gulf.',
     detail: 'Spanish-era ruins · Coastal trail',
-    image:
-      'https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=1200&q=82'
+    image: '/guisi-lighthouse.png'
   },
   {
     name: 'Trappist Monastery',
@@ -25,8 +24,7 @@ export const landmarks = [
     description:
       'A peaceful monastery where visitors can learn about contemplative life and shop for locally made mango jams, pastries, and prayerful keepsakes.',
     detail: 'Monastic grounds · Local products',
-    image:
-      'https://images.unsplash.com/photo-1548018560-c7196548e84d?auto=format&fit=crop&w=1200&q=82'
+    image: '/trappist-monastery.png'
   },
   {
     name: 'Balaan Bukid',

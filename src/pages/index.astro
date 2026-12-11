@@ -1,93 +1,223 @@
+
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Section from '../components/Section.astro';
-import LandmarkCard from '../components/LandmarkCard.astro';
-import FestivalCard from '../components/FestivalCard.astro';
-import { landmarks } from '../data/landmarks.js';
-import { festivals } from '../data/festivals.js';
-
-const featuredLandmarks = landmarks.slice(0, 3);
-const featuredFestivals = festivals.slice(0, 3);
 ---
 
-<BaseLayout
-  title="Guimaras Island Province"
-  description="A cultural heritage, local tourism, and festival guide to Guimaras Island Province."
->
-  <section class="hero">
-    <div class="hero-image" aria-hidden="true"></div>
-    <div class="hero-shade" aria-hidden="true"></div>
-    <div id="home-hero-content" class="container-shell hero-content">
-      <p class="eyebrow light">Island province · Western Visayas</p>
-      <h1>Guimaras,<br />where heritage meets the sea.</h1>
-      <p class="hero-tagline">
-        Discover mango orchards, sacred hills, coastal legends, and festivals shaped by island life.
+<BaseLayout title="Home | Guimaras Heritage Guide">
+
+  <!-- HERO SECTION -->
+  <section class="relative flex min-h-[650px] items-center justify-center overflow-hidden">
+
+    <img
+      src="https://riley.ph/wp-content/uploads/2018/06/guimaras-mango-research-center-7-5.jpg"
+      alt="Mango orchard in Guimaras"
+      class="absolute inset-0 h-full w-full object-cover"
+    />
+
+    <div class="absolute inset-0 bg-black/55"></div>
+
+    <div class="relative z-10 mx-auto max-w-4xl px-6 py-28 text-center text-white">
+
+      <p class="mb-5 font-bold uppercase tracking-[0.3em] text-mango">
+        Welcome to Western Visayas
       </p>
-      <a href="/landmarks" class="button button-primary">Explore the island</a>
+
+      <h1 class="text-5xl font-black md:text-7xl">
+        Discover <span class="text-mango">Guimaras</span>
+      </h1>
+
+      <p class="mx-auto mt-6 max-w-2xl text-lg leading-8">
+        The Sweetest Mango Island, rich in culture, history,
+        natural beauty, and local traditions.
+      </p>
+
+      <a href="/landmarks"
+        class="mt-8 inline-block rounded-full bg-mango px-8 py-4 font-bold text-forest transition hover:bg-white">
+        Explore Guimaras
+      </a>
+
     </div>
-    <div class="hero-scroll" aria-hidden="true">Scroll to discover <span>↓</span></div>
   </section>
 
-  <Section
-    eyebrow="Destination overview"
-    title="Small island. Deep stories."
-    description="Guimaras is a province of gentle coastlines, working communities, and living traditions. This guide connects the places, celebrations, and practical details that make a visit meaningful."
-  >
-    <div class="overview-grid">
-      <article class="overview-card reveal">
-        <span>01</span>
-        <h3>Heritage in place</h3>
-        <p>Historic estates, Spanish-era ruins, pilgrimage hills, and monastic grounds tell the island’s layered story.</p>
-      </article>
-      <article class="overview-card reveal">
-        <span>02</span>
-        <h3>Culture in motion</h3>
-        <p>Island festivals bring together mango growers, fisherfolk, dancers, artisans, and visiting families.</p>
-      </article>
-      <article class="overview-card reveal">
-        <span>03</span>
-        <h3>Travel thoughtfully</h3>
-        <p>Plan around the weather, respect sacred spaces, and support community-owned experiences and local produce.</p>
-      </article>
-    </div>
-  </Section>
 
-  <Section
-    eyebrow="Featured highlights"
-    title="Three places to begin"
-    description="Start with a historic estate, a coastal lighthouse, and a hilltop pilgrimage site."
-  >
-    <div class="card-grid">
-      {featuredLandmarks.map((item) => <LandmarkCard item={item} />)}
-    </div>
-    <div class="section-action">
-      <a href="/landmarks" class="text-link">View all heritage sites <span>→</span></a>
-    </div>
-  </Section>
+  <!-- DESTINATION OVERVIEW -->
+  <section class="bg-cream px-6 py-20 text-forest dark:bg-dark dark:text-cream">
 
-  <Section
-    eyebrow="Festival preview"
-    title="The island’s calendar has a rhythm"
-    description="From mango season in May to Lenten devotion and coastal celebrations, culture is best experienced in community."
-  >
-    <div class="festival-grid">
-      {featuredFestivals.map((item) => <FestivalCard item={item} />)}
-    </div>
-    <div class="section-action">
-      <a href="/festivals" class="text-link">Explore the full calendar <span>→</span></a>
-    </div>
-  </Section>
+    <div class="mx-auto grid max-w-6xl items-center gap-12 md:grid-cols-2">
 
-  <section class="explore-prompt">
-    <div class="container-shell explore-inner reveal">
-      <p class="eyebrow light">Ready to wander?</p>
-      <h2>Choose a route through Guimaras.</h2>
-      <p>Pair heritage stops with a festival date or build practical travel details into your island itinerary.</p>
-      <div class="prompt-links">
-        <a href="/landmarks" class="button button-light">Heritage & landmarks</a>
-        <a href="/festivals" class="button button-outline-light">Festivals & calendar</a>
-        <a href="/visit" class="button button-outline-light">Visitor guide</a>
+      <div>
+        <p class="font-bold uppercase tracking-widest text-ocean">
+          About the Island
+        </p>
+
+        <h2 class="mt-3 text-3xl font-black md:text-4xl">
+          A Place of Culture, Nature and Heritage
+        </h2>
+
+        <p class="mt-6 leading-8">
+          Guimaras is an island province in Western Visayas,
+          Philippines. It is famous for its sweet mangoes,
+          beautiful beaches, historical landmarks, and
+          colorful cultural celebrations.
+        </p>
+
+        <a href="/visit"
+          class="mt-6 inline-block font-bold text-ocean hover:text-mango">
+          Plan Your Visit →
+        </a>
+      </div>
+
+      <img
+        src="https://www.vigattintourism.com/assets/article_main_photos/optimize/1344821669vel9Sbdb.jpg"
+        alt="Roca Encantada Heritage House in Guimaras"
+        class="h-80 w-full rounded-2xl object-cover shadow-lg"
+      />
+
+    </div>
+  </section>
+
+
+  <!-- FEATURED HIGHLIGHTS -->
+  <section class="bg-white px-6 py-20 dark:bg-dark">
+
+    <div class="mx-auto max-w-6xl">
+
+      <div class="text-center">
+
+        <p class="font-bold uppercase tracking-widest text-ocean">
+          Explore the Island
+        </p>
+
+        <h2 class="mt-3 text-3xl font-black text-forest dark:text-mango md:text-4xl">
+          Featured Highlights
+        </h2>
+
+        <p class="mt-4 text-forest/70 dark:text-cream/70">
+          Discover the remarkable places and traditions of Guimaras.
+        </p>
+
+      </div>
+
+      <div class="mt-12 grid gap-8 md:grid-cols-3">
+
+        <!-- ROCA ENCANTADA -->
+        <article class="overflow-hidden rounded-2xl bg-cream shadow-md transition hover:-translate-y-2 dark:bg-forest">
+
+          <img
+            src="https://www.vigattintourism.com/assets/article_main_photos/optimize/1344821669vel9Sbdb.jpg"
+            alt="Roca Encantada in Buenavista, Guimaras"
+            class="h-56 w-full object-cover"
+          />
+
+          <div class="p-6">
+            <p class="text-sm font-bold text-ocean">HERITAGE</p>
+
+            <h3 class="mt-2 text-xl font-black text-forest dark:text-mango">
+              Roca Encantada
+            </h3>
+
+            <p class="mt-3 text-sm leading-6 text-forest/70 dark:text-cream/70">
+              A historic heritage house overlooking the beautiful
+              waters of Guimaras Strait.
+            </p>
+
+            <a href="/landmarks"
+              class="mt-5 inline-block font-bold text-ocean">
+              Explore More →
+            </a>
+          </div>
+        </article>
+
+
+        <!-- GUISI LIGHTHOUSE -->
+        <article class="overflow-hidden rounded-2xl bg-cream shadow-md transition hover:-translate-y-2 dark:bg-forest">
+
+          <img
+            src="https://coinventmediastorage.blob.core.windows.net/media-storage-container/gphoto_ChIJaaIs4DuMrjMRLi8szyzLdn8_1.jpg"
+            alt="Guisi Lighthouse Ruins in Nueva Valencia, Guimaras"
+            class="h-56 w-full object-cover"
+          />
+
+          <div class="p-6">
+            <p class="text-sm font-bold text-ocean">HISTORICAL SITE</p>
+
+            <h3 class="mt-2 text-xl font-black text-forest dark:text-mango">
+              Guisi Lighthouse
+            </h3>
+
+            <p class="mt-3 text-sm leading-6 text-forest/70 dark:text-cream/70">
+              Explore the historic lighthouse ruins and their
+              surrounding stone structures.
+            </p>
+
+            <a href="/landmarks"
+              class="mt-5 inline-block font-bold text-ocean">
+              Explore More →
+            </a>
+          </div>
+        </article>
+
+
+        <!-- MANGGAHAN FESTIVAL -->
+        <article class="overflow-hidden rounded-2xl bg-cream shadow-md transition hover:-translate-y-2 dark:bg-forest">
+
+          <img
+            src="https://guimarasmanggahan.com/storage/2025/04/441488518_840602664763571_1423136033057924010_n-1.png"
+            alt="Manggahan Festival street dancers in Guimaras"
+            class="h-56 w-full object-cover"
+          />
+
+          <div class="p-6">
+            <p class="text-sm font-bold text-ocean">CULTURE</p>
+
+            <h3 class="mt-2 text-xl font-black text-forest dark:text-mango">
+              Manggahan Festival
+            </h3>
+
+            <p class="mt-3 text-sm leading-6 text-forest/70 dark:text-cream/70">
+              Celebrate Guimaras mangoes through colorful
+              street dancing and cultural performances.
+            </p>
+
+            <a href="/festivals"
+              class="mt-5 inline-block font-bold text-ocean">
+              Explore More →
+            </a>
+          </div>
+        </article>
+
       </div>
     </div>
   </section>
+
+
+  <!-- EXPLORE MORE -->
+  <section class="bg-forest px-6 py-20 text-center text-cream">
+
+    <h2 class="text-3xl font-black md:text-4xl">
+      Experience the Beauty of
+      <span class="text-mango">Guimaras</span>
+    </h2>
+
+    <p class="mx-auto mt-5 max-w-2xl text-cream/80">
+      Discover the island's heritage, explore its attractions,
+      and experience its unique cultural traditions.
+    </p>
+
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+
+      <a href="/landmarks"
+        class="rounded-full bg-mango px-7 py-3 font-bold text-forest hover:bg-white">
+        View Landmarks
+      </a>
+
+      <a href="/festivals"
+        class="rounded-full border-2 border-cream px-7 py-3 font-bold hover:bg-cream hover:text-forest">
+        Discover Festivals
+      </a>
+
+    </div>
+
+  </section>
+
 </BaseLayout>

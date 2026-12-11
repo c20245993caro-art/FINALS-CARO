@@ -1,41 +1,30 @@
+
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import PageHeader from '../components/PageHeader.astro';
-import Section from '../components/Section.astro';
-import LandmarkCard from '../components/LandmarkCard.astro';
-import { landmarks } from '../data/landmarks.js';
 ---
 
-<BaseLayout
-  title="Heritage & Landmarks"
-  description="Explore six heritage sites, landmarks, and natural attractions across Guimaras."
->
-  <PageHeader
-    eyebrow="Heritage & landmarks"
-    title="Stories written into the landscape"
-    description="From old estates and lighthouse ruins to pilgrimage hills and offshore islets, every stop reveals another side of Guimaras."
-    image="https://images.unsplash.com/photo-1548018560-c7196548e84d?auto=format&fit=crop&w=1800&q=84"
-  />
+<BaseLayout title="Landmarks | Guimaras Heritage Guide">
 
-  <Section
-    eyebrow="Island catalog"
-    title="Six places with a story"
-    description="Use this catalog to create a heritage route, a nature day, or a slower journey through the island."
-  >
-    <div class="card-grid catalog-grid">
-      {landmarks.map((item) => <LandmarkCard item={item} />)}
-    </div>
-  </Section>
+  <section class="bg-forest px-6 py-20 text-center text-cream">
+    <h1 class="text-4xl font-black text-mango md:text-6xl">
+      Heritage & Landmarks
+    </h1>
+    <p class="mt-4">
+      Discover the historical places and natural beauty of Guimaras.
+    </p>
+  </section>
 
-  <section class="route-note">
-    <div class="container-shell route-note-inner reveal">
-      <p class="eyebrow">A respectful route</p>
-      <h2>Look closely. Tread lightly.</h2>
-      <p>
-        Ask before photographing people, keep to marked trails, avoid touching historic surfaces,
-        and follow local guidance at pilgrimage and marine sites.
+  <section class="min-h-96 bg-cream px-6 py-20 dark:bg-dark">
+    <div class="mx-auto max-w-6xl">
+      <h2 class="text-3xl font-black text-forest dark:text-mango">
+        Explore Guimaras
+      </h2>
+
+      <p class="mt-4 text-forest dark:text-cream">
+        Discover Roca Encantada, Guisi Lighthouse Ruins,
+        Trappist Monastery, Balaan Bukid, and other attractions.
       </p>
-      <a href="/visit" class="text-link">Read the visitor guide <span>→</span></a>
     </div>
   </section>
+
 </BaseLayout>
